@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 130" width="800" height="130">
+  <foreignObject width="800" height="130">
+    <div xmlns="http://www.w3.org/1999/xhtml" class="wrap">
+      <style>
+        .wrap { height:130px; box-sizing:border-box; border-radius:14px; display:flex; flex-direction:column;
+                align-items:center; justify-content:center; gap:6px; overflow:hidden; position:relative;
+                background: linear-gradient(120deg,#0b2545,#13315c,#134074,#1b6a8a,#0b2545);
+                background-size: 300% 300%; animation: tide 12s ease-in-out infinite;
+                font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+        @keyframes tide { 50% { background-position: 100% 50%; } }
+        .wrap::after { content:""; position:absolute; inset:0;
+                background: radial-gradient(circle at 20% 120%, rgba(255,255,255,.18), transparent 40%),
+                            radial-gradient(circle at 80% -20%, rgba(255,255,255,.12), transparent 40%); }
+        h1 { margin:0; font-size:46px; letter-spacing:.35em; padding-left:.35em; font-weight:800;
+             background: linear-gradient(90deg,#eef4ed,#8da9c4,#eef4ed); background-size:200% auto;
+             -webkit-background-clip:text; background-clip:text; color:transparent;
+             animation: shine 6s linear infinite; }
+        @keyframes shine { to { background-position: 200% center; } }
+        .type { color:#8da9c4; font-size:15px; white-space:nowrap; overflow:hidden; width:0;
+                border-right:2px solid #eef4ed;
+                animation: typing 3.5s steps(32) 0.5s forwards, caret .8s step-end infinite; }
+        @keyframes typing { to { width: 32ch; } }
+        @keyframes caret { 50% { border-color: transparent; } }
+        @media (prefers-reduced-motion: reduce) { * { animation:none !important; } .type { width:32ch; } }
+      </style>
+      <h1>CAHTEH</h1>
+      <div class="type">&#x2693; ahoy &#8212; welcome aboard, sailor</div>
+    </div>
+  </foreignObject>
+</svg>

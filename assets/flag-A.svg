@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 102 90" width="102" height="90">
+  <style>.f{transform-origin:0 30px;animation:wave 2.2s ease-in-out infinite alternate;animation-delay:-0.4s}
+  @keyframes wave{from{transform:skewY(-3deg) scaleX(.97)}to{transform:skewY(3deg) scaleX(1)}}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+  <defs><clipPath id="c"><path d="M0,0 H90 L70,30 L90,60 H0 Z"/></clipPath></defs>
+  <g class="f"><g clip-path="url(#c)"><rect width="45" height="60" fill="#ffffff"/><path d="M45,0 H90 L70,30 L90,60 H45 Z" fill="#003f87"/></g>
+  <g clip-path="url(#c)" fill="none" stroke="#000" stroke-opacity=".12" stroke-width="2"><rect width="90" height="60"/></g></g>
+  <text x="45" y="80" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12" fill="#8b949e">A</text>
+</svg>
